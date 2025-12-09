@@ -1,0 +1,73 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Finca Romelia Orchids & Birds",
+        "descripcion": "Finca con jardines de orquídeas y áreas de bosque, ideal para observación de aves y naturaleza.",
+        "aves": [
+          "Colibrí esmeralda",
+          "Tangara multicolor",
+          "Reinita torcaz",
+          "Chiví montañero"
+        ],
+        "horario_ideal": "6:00 AM - 10:00 AM",
+        "dificultad": "Media"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.62946041559417,
+            5.086035181455524
+          ],
+          [
+            -75.62976061183032,
+            5.0860279587188995
+          ],
+          [
+            -75.63002732134076,
+            5.085942389616905
+          ],
+          [
+            -75.63019983128615,
+            5.0858589119070245
+          ],
+          [
+            -75.63039300811243,
+            5.085847426056614
+          ],
+          [
+            -75.63072543211331,
+            5.086116257187662
+          ],
+          [
+            -75.63098688839581,
+            5.086472088224536
+          ],
+          [
+            -75.63115660052306,
+            5.086886225742474
+          ],
+          [
+            -75.63142475507448,
+            5.087082862051906
+          ],
+          [
+            -75.63192724990358,
+            5.087058096202727
+          ],
+          [
+            -75.63216060600135,
+            5.087027434220952
+          ],
+          [
+            -75.63239520732789,
+            5.087078840225004
+          ]
+        ]
+      }
+    }
+  ]
+}

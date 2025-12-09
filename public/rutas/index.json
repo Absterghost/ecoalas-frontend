@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "nombre": "Bosque y Embalse San Francisco",
+    "archivo": "bosqueyembalsesanfrancisco.geojson"
+  },
+  {
+    "id": 2,
+    "nombre": "Ecoparque Alcázares Arenillo",
+    "archivo": "ecoparquealcazaresarenillo.geojson"
+  },
+  {
+    "id": 3,
+    "nombre": "Ecoparque Los Yarumos",
+    "archivo": "ecoparquelosyarumos.geojson"
+  },
+  {
+    "id": 4,
+    "nombre": "Finca Romelia Orchids & Birds",
+    "archivo": "fincaromeliaorchids&birds.geojson"
+  },
+  {
+    "id": 5,
+    "nombre": "Hacienda Venecia",
+    "archivo": "haciendavenecia.geojson"
+  },
+  {
+    "id": 6,
+    "nombre": "Limite Caldas",
+    "archivo": "limitecaldas.geojson"
+  },
+  {
+    "id": 7,
+    "nombre": "RecintoDelPensamiento",
+    "archivo": "recintodelpensamiento.geojson"
+  },
+  {
+    "id": 8,
+    "nombre": "Reserva Natural Río Blanco",
+    "archivo": "reservanaturalrioblanco.geojson"
+  },
+  {
+    "id": 9,
+    "nombre": "Finca Río Claro – Don Miguel",
+    "archivo": "rioclarofincadonmiguel.geojson"
+  },
+  {
+    "id": 10,
+    "nombre": "Tinamú Birding Nature Reserve",
+    "archivo": "tinamubirding.geojson"
+  }
+]

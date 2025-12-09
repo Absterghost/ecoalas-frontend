@@ -1,0 +1,61 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Finca Río Claro – Don Miguel",
+        "descripcion": "Parcela rural con senderos junto al río, ideal para observación de aves y naturaleza.",
+        "aves": [
+          "Colibrí verdecillo",
+          "Torcaza montañera",
+          "Chiví de río",
+          "Reinita ceja-amarilla"
+        ],
+        "horario_ideal": "6:00 AM - 10:00 AM",
+        "dificultad": "Media"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.55858369689629,
+            4.981801843030766
+          ],
+          [
+            -75.55875192306152,
+            4.9817468132880265
+          ],
+          [
+            -75.5588657590024,
+            4.9815866341914585
+          ],
+          [
+            -75.55886559023406,
+            4.981415070723671
+          ],
+          [
+            -75.55878555570719,
+            4.98127868171396
+          ],
+          [
+            -75.55874959800556,
+            4.98107170821126
+          ],
+          [
+            -75.55874496864577,
+            4.980472914283709
+          ],
+          [
+            -75.5586325006055,
+            4.980332223706924
+          ],
+          [
+            -75.55847336515112,
+            4.980263614358975
+          ]
+        ]
+      }
+    }
+  ]
+}
